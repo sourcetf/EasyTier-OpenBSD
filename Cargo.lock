@@ -2560,6 +2560,7 @@ dependencies = [
  "hyper-util",
  "indoc",
  "kcp-sys",
+ "libc",
  "log",
  "machine-uid",
  "maplit",
@@ -4021,8 +4022,6 @@ dependencies = [
 [[package]]
 name = "guarden"
 version = "0.3.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "11e5aa725802d305ed9726003d1d2c0329cea9802314d482b7d1206b10e92461"
 dependencies = [
  "futures-core",
  "guarden-macros",
@@ -10629,7 +10628,6 @@ checksum = "d2df906b07856748fa3f6e0ad0cbaa047052d4a7dd609e231c4f72cee8c36f31"
 [[package]]
 name = "tun-easytier"
 version = "1.1.1"
-source = "git+https://github.com/EasyTier/rust-tun?rev=43621f70b02c47086b40d34fdde997719668a6c0#43621f70b02c47086b40d34fdde997719668a6c0"
 dependencies = [
  "bytes",
  "cfg-if",
@@ -12551,3 +12549,7 @@ dependencies = [
  "syn 3.0.6",
  "winnow 1.0.4",
 ]
+
+[[patch.unused]]
+name = "boringtun-easytier"
+version = "0.6.1"
